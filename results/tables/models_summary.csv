@@ -1,0 +1,9 @@
+model,cv_roc_auc,cv_roc_auc_std,test_roc_auc,test_pr_auc,test_precision,test_recall,test_f1,test_f1_at_default_threshold,test_accuracy,f1_threshold,train_rows,tuning_time_s,best_params
+Baseline (majority class),0.5,0.0,0.5,0.1127,0.0,0.0,0.0,0.0,0.8873,0.5,32940,0.5767,{}
+Logistic Regression,0.7908,0.0077,0.8001,0.4453,0.4569,0.5485,0.4985,0.4604,0.8757,0.6754,32940,9.0434,"{""C"": 0.1, ""class_weight"": ""balanced""}"
+K-Nearest Neighbors,0.7855,0.008,0.8002,0.4458,0.4508,0.583,0.5085,0.3197,0.873,0.199,32940,8.4224,"{""n_neighbors"": 201, ""weights"": ""uniform""}"
+Naive Bayes,0.7716,0.0101,0.7802,0.3848,0.4207,0.4461,0.4331,0.4361,0.8684,0.6912,32940,1.2132,"{""var_smoothing"": 0.01}"
+SVM (RBF kernel),0.7736,0.0128,0.7824,0.4077,0.4601,0.5647,0.507,0.4629,0.8763,0.8443,12000,84.4589,"{""C"": 1.0, ""class_weight"": ""balanced"", ""gamma"": 0.01}"
+Decision Tree,0.7857,0.0095,0.8059,0.4564,0.4696,0.5668,0.5137,0.3805,0.8791,0.2105,32940,17.1446,"{""class_weight"": null, ""max_depth"": 8, ""min_samples_leaf"": 20}"
+Random Forest,0.7985,0.0095,0.8125,0.488,0.4638,0.6067,0.5257,0.492,0.8766,0.6398,32940,61.6021,"{""class_weight"": ""balanced"", ""min_samples_leaf"": 20}"
+Gradient Boosting,0.8014,0.0087,0.8145,0.4934,0.4762,0.5938,0.5285,0.3532,0.8806,0.214,32940,20.1828,"{""class_weight"": null, ""learning_rate"": 0.03, ""max_leaf_nodes"": 15}"

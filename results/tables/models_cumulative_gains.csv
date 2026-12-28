@@ -1,0 +1,9 @@
+model,subscribers_reached_calling_top_5pct,subscribers_reached_calling_top_10pct,subscribers_reached_calling_top_20pct,subscribers_reached_calling_top_30pct,subscribers_reached_calling_top_50pct
+Baseline (majority class),4.8491,9.6983,19.3966,30.1724,50.3233
+Logistic Regression,25.8621,44.8276,64.3319,72.9526,82.5431
+K-Nearest Neighbors,26.2931,44.0733,64.7629,70.9052,83.0819
+Naive Bayes,24.7845,40.625,60.2371,71.6595,80.7112
+SVM (RBF kernel),23.7069,43.1034,64.4397,72.4138,79.9569
+Decision Tree,26.7241,44.8276,65.9483,72.9526,84.1595
+Random Forest,28.6638,47.306,66.056,73.9224,83.5129
+Gradient Boosting,27.8017,46.3362,67.0259,73.9224,84.0517

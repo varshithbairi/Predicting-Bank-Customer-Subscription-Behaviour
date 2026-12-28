@@ -1,0 +1,12 @@
+item,value
+Rows in bank-additional-full.csv,"41,188"
+Exact duplicate rows (dropped),12
+Rows after cleaning,"41,176"
+Published input features,20
+  numeric,10
+  categorical,10
+Subscribed (y = yes),"4,639"
+Did not subscribe (y = no),"36,537"
+Subscription rate,11.27%
+Previously contacted (pdays != 999),3.68%
+Rows with at least one 'unknown',25.98%

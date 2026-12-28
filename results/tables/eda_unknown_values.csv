@@ -1,0 +1,7 @@
+feature,unknown_count,unknown_pct,subscription_rate_unknown_pct,subscription_rate_known_pct
+default,8596,20.8762,5.1536,12.8791
+education,1730,4.2015,14.5087,11.1241
+housing,990,2.4043,10.8081,11.2776
+loan,990,2.4043,10.8081,11.2776
+job,330,0.8014,11.2121,11.2667
+marital,80,0.1943,15.0,11.259

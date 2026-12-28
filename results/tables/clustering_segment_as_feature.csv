@@ -1,0 +1,5 @@
+model,features,precision,precision_std,recall,recall_std,f1,f1_std,roc_auc,roc_auc_std,pr_auc,pr_auc_std,balanced_accuracy,balanced_accuracy_std,fit_time_s
+Logistic Regression,without segment,0.6733,0.0225,0.2277,0.0077,0.3401,0.0076,0.79,0.0076,0.4493,0.0128,0.6068,0.0033,0.7487
+Logistic Regression,with K-Means segment (k=5),0.672,0.0235,0.2277,0.007,0.3399,0.0058,0.7897,0.0077,0.4497,0.0127,0.6068,0.0028,1.3882
+Decision Tree,without segment,0.6515,0.0223,0.2528,0.0213,0.3633,0.0191,0.7838,0.0078,0.4206,0.0141,0.6177,0.0092,0.4805
+Decision Tree,with K-Means segment (k=5),0.6555,0.0163,0.249,0.017,0.3604,0.0163,0.7838,0.0078,0.4209,0.014,0.6161,0.0076,0.9775

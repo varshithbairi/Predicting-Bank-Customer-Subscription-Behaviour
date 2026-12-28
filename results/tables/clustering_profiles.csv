@@ -1,0 +1,6 @@
+cluster,customers,share_pct,subscription_rate_pct,mean_age,top_job,top_job_share_pct,top_education,top_marital,default_unknown_pct,housing_loan_pct,personal_loan_pct,distinctive_trait,description
+C1,7319,17.7749,15.8765,56.0961,retired,21.6423,university.degree,married,12.9389,55.4037,14.6741,retired: 22% (vs 4% overall),avg. age 56 · retired: 22% (vs 4% overall)
+C2,10114,24.5629,14.7716,31.2076,admin.,35.1295,university.degree,single,7.1782,54.6174,15.5329,single: 100% (vs 28% overall),avg. age 31 · single: 100% (vs 28% overall)
+C3,8933,21.6947,10.1198,36.9687,admin.,27.2585,university.degree,married,0.4366,96.1827,17.1275,has a housing loan: 96% (vs 52% overall),avg. age 37 · has a housing loan: 96% (vs 52% overall)
+C4,7974,19.3656,9.5937,37.4364,admin.,26.3732,university.degree,married,0.602,0.0,13.4688,no housing loan: 100% (vs 45% overall),avg. age 37 · no housing loan: 100% (vs 45% overall)
+C5,6836,16.6019,4.5933,42.8701,blue-collar,43.0954,basic.9y,married,100.0,49.7367,14.6138,credit-default status unknown: 100% (vs 21% overall),avg. age 43 · credit-default status unknown: 100% (vs 21% overall)

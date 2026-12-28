@@ -1,0 +1,43 @@
+{
+  "model_name": "Gradient Boosting",
+  "selected_by": "highest cross-validated ROC-AUC on the training set",
+  "best_params": {
+    "class_weight": null,
+    "learning_rate": 0.03,
+    "max_leaf_nodes": 15
+  },
+  "decision_threshold": 0.21401174675102302,
+  "threshold_rule": "maximises F1 on out-of-fold training predictions",
+  "features": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "campaign",
+    "pdays",
+    "prev_contacted",
+    "previous",
+    "poutcome",
+    "emp_var_rate",
+    "cons_price_idx",
+    "cons_conf_idx",
+    "euribor3m",
+    "nr_employed"
+  ],
+  "cv_roc_auc": 0.8014425897254288,
+  "test_metrics_at_threshold": {
+    "accuracy": 0.8806459446333171,
+    "balanced_accuracy": 0.7554135878489328,
+    "precision": 0.4762316335350043,
+    "recall": 0.59375,
+    "f1": 0.528537170263789,
+    "roc_auc": 0.8145222435734103,
+    "pr_auc": 0.4933675951872094
+  }
+}

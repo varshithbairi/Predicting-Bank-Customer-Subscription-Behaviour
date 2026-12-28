@@ -1,0 +1,17 @@
+feature_set,kind,n_features,model,precision,precision_std,recall,recall_std,f1,f1_std,roc_auc,roc_auc_std,pr_auc,pr_auc_std,balanced_accuracy,balanced_accuracy_std,fit_time_s
+Client only,cumulative,7,Logistic Regression,0.0,0.0,0.0,0.0,0.0,0.0,0.6468,0.0073,0.2023,0.0136,0.5,0.0,0.2688
+Client only,cumulative,7,Random Forest,0.4532,0.0915,0.0156,0.0031,0.0301,0.0059,0.6421,0.0067,0.2236,0.0081,0.5065,0.0014,4.2054
+Client + Contact,cumulative,11,Logistic Regression,0.5097,0.039,0.0598,0.0098,0.1069,0.0163,0.7366,0.007,0.3107,0.008,0.5263,0.0047,0.2918
+Client + Contact,cumulative,11,Random Forest,0.5276,0.0464,0.0698,0.0088,0.1232,0.0149,0.7502,0.0074,0.3331,0.0083,0.5309,0.0046,5.4786
+Client + Contact + History,cumulative,15,Logistic Regression,0.6618,0.0364,0.1846,0.0096,0.2883,0.0107,0.7597,0.0072,0.4013,0.0115,0.5862,0.0042,0.5281
+Client + Contact + History,cumulative,15,Random Forest,0.6639,0.032,0.1997,0.0079,0.3067,0.0076,0.7708,0.0075,0.4256,0.0129,0.5934,0.0032,6.3168
++ Economic = all pre-call features,cumulative,20,Logistic Regression,0.6733,0.0225,0.2277,0.0077,0.3401,0.0076,0.79,0.0076,0.4493,0.0128,0.6068,0.0033,0.7367
++ Economic = all pre-call features,cumulative,20,Random Forest,0.6534,0.011,0.2525,0.0127,0.364,0.0125,0.7945,0.0073,0.4657,0.014,0.6177,0.0057,5.8708
++ Duration (leaks the outcome),leakage,21,Logistic Regression,0.6681,0.015,0.419,0.0104,0.5149,0.0075,0.9339,0.0022,0.5975,0.0156,0.6963,0.0047,0.6078
++ Duration (leaks the outcome),leakage,21,Random Forest,0.6906,0.0154,0.4109,0.0116,0.515,0.0074,0.9452,0.0022,0.6579,0.014,0.6938,0.005,7.2393
+Contact only,single group,4,Logistic Regression,0.5448,0.0181,0.0445,0.0075,0.0821,0.0131,0.7094,0.0063,0.289,0.0066,0.5199,0.0035,0.1939
+Contact only,single group,4,Random Forest,0.515,0.0311,0.0949,0.0138,0.1596,0.0195,0.7164,0.0081,0.2981,0.0082,0.5417,0.006,2.5699
+History only,single group,4,Logistic Regression,0.6454,0.0267,0.2067,0.0029,0.313,0.0056,0.6151,0.0073,0.2584,0.0097,0.5961,0.0019,0.1073
+History only,single group,4,Random Forest,0.6671,0.0226,0.1805,0.0125,0.2838,0.0139,0.6151,0.0074,0.2576,0.0053,0.5845,0.0055,0.8406
+Economic only,single group,5,Logistic Regression,0.2969,0.2492,0.0197,0.0162,0.0369,0.0304,0.7465,0.0096,0.3491,0.014,0.5085,0.0071,0.1295
+Economic only,single group,5,Random Forest,0.5423,0.0169,0.2102,0.0164,0.3023,0.015,0.7919,0.0075,0.3976,0.0112,0.5938,0.0068,1.753
