@@ -89,7 +89,9 @@ first code cell to recompute everything inside the notebook.
 ├── run_experiments.py         # runs every study, writes results/
 ├── predict.py                 # scores new customers with the saved best model
 ├── requirements.txt
-├── data/raw/                  # downloaded dataset (not committed; re-download with python -m src.download)
+├── data/raw/                  # dataset (UCI Bank Marketing, CC BY 4.0)
+├── literature/                # downloaded reference papers (see literature/README.md)
+├── submission/                # final report (PDF) and slides (PPTX)
 ├── notebooks/
 │   └── bank_marketing_analysis.ipynb
 ├── src/
